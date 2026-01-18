@@ -117,6 +117,52 @@
       "date": "2025-12-10T16:30:00.000Z",
       "coverImage": "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg",
       "content": "Ethics form the backbone of trust in financial systems. With increased automation and complex instruments, ethical judgment plays a crucial role in decision-making. Short-term gains achieved through unethical practices often lead to long-term damage.\n\nProfessionals must prioritize transparency, integrity, and accountability. Strong ethical frameworks protect not only clients but also the credibility of the profession.\n\nIn an era of rapid change, ethics remain a constant guiding principle."
+    },
+    {
+      "id": "ea6c",
+      "title": "fullstack",
+      "category": [
+        "TECH"
+      ],
+      "description": "fullstack is the best carrier option",
+      "content": "full stack",
+      "coverImage": "",
+      "date": "1/17/2026"
+    },
+    {
+      "id": "20f7",
+      "title": "coding future",
+      "description": "coding is a amazing things",
+      "content": "engineer always best in coding",
+      "coverImage": "",
+      "category": [
+        "TECH"
+      ],
+      "date": "2026-01-17T04:02:09.155Z"
+    },
+    {
+      "id": "6fbc",
+      "title": "ai in auditing",
+      "summary": "kay skills",
+      "content": "how artificial intelligence",
+      "image": "",
+      "date": "2026-01-17T12:04:59.198Z"
+    },
+    {
+      "id": "1768715980366",
+      "title": "fullstack",
+      "description": "coding",
+      "coverImg": "",
+      "content": "fullstack best caarrier option",
+      "date": "2026-01-18T05:59:40.366Z"
+    },
+    {
+      "id": "1768722725751",
+      "title": "",
+      "description": "",
+      "coverImage": "",
+      "content": "",
+      "date": "2026-01-18T07:52:05.751Z"
     }
   ]
 }
